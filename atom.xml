@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>Own the Whole Stack</title>
+    <subtitle>From the OS to apps that need no cloud. Rust, NixOS, k3s, WASM, and local-first software, written up from a homelab that actually runs it.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://sammasak.github.io/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://sammasak.github.io"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    
+    <id>https://sammasak.github.io/atom.xml</id>
+</feed>
