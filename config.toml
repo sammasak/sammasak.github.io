@@ -1,0 +1,19 @@
+base_url = "https://sammasak.github.io"
+title = "Own the Whole Stack"
+description = "From the OS to apps that need no cloud. Rust, NixOS, k3s, WASM, and local-first software, written up from a homelab that actually runs it."
+default_language = "en"
+compile_sass = true
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+build_search_index = false
+author = "Lukas Rajala"
+
+[markdown.highlighting]
+enabled = true
+theme = "ayu-dark"
+
+[extra]
+# Project pages served by other repos shadow these subpaths on the user site.
+# NEVER create content/playground/ or content/chat/ — they would be unreachable.
+demo_playground = "/playground/egui/"
+demo_chat = "/chat/egui/"

@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="intro">
+  {{ section.content | safe }}
+</section>
+
+{% set posts = get_section(path="posts/_index.md") %}
+{% if posts.pages %}
+<section>
+  <h2>Latest posts</h2>
+  <ul class="post-list">
+  {% for page in posts.pages %}
+    <li>
+      <span class="post-date">{{ page.date | date(format="%Y-%m-%d") }}</span>
+      <a href="{{ page.permalink | safe }}">{{ page.title }}</a>
+      {% if page.description %}<p class="post-teaser">{{ page.description }}</p>{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% set series = get_section(path="series/_index.md") %}
+{% if series.subsections %}
+<section>
+  <h2>Series</h2>
+  <ul class="post-list">
+  {% for s in series.subsections %}
+    {% set sub = get_section(path=s) %}
+    <li><a href="{{ sub.permalink | safe }}">{{ sub.title }}</a>
+      {% if sub.description %}<p class="post-teaser">{{ sub.description }}</p>{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endblock content %}
